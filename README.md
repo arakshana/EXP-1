@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |ANUKSHA S | **Reg. No.:** |26016254|
+| **Name:** |RAKSHANA| **Reg. No.:** |26005835|
 |---|---|---|---|
-| **Date:** |11.11.26 | **Batch / Section:** |260DJ121|
+| **Date:** |15.11.26 | **Batch / Section:** |19EE305|
 
 ---
 

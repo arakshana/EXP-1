@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |RAKSHANA| **Reg. No.:** |26005835|
+| **Name:** |RAKSHANA A| **Reg. No.:** |26005835|
 |---|---|---|---|
 | **Date:** |15.11.26 | **Batch / Section:** |19EE305|
 
